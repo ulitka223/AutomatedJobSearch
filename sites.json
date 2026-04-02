@@ -1,0 +1,89 @@
+{
+    "KB Bank": {
+		"type": "graphql",
+        "url": "https://kb.jobs.cz/?location=R200000",
+        "host": "kb.jobs.cz",
+        "widgetId": "affe0ceb-3c20-420a-93e8-9a166d797451",
+        "apiKey": "b96b2f19ef7bb6cd452fbd56f4e2851df3f776290fbdbe7245d89a5b8e054a11",
+        "filters": [{"type": "location", "values": ["R200000"]}]
+    },
+    "Commerzbank": {
+		"type": "graphql",
+        "url": "https://commerzbank.jobs.cz/job-opportunities?",
+        "host": "commerzbank.jobs.cz",
+        "widgetId": "a77e8a3d-6618-47c2-88b9-e21633f03bb2",
+        "apiKey": "03a2636b5433c5423362e5cbffb3486ed0fffecdba4c0f02977036d0747fd3ca",
+        "filters": []
+    },
+	"CSOB": {
+		"type": "graphql",
+		"url": "https://csob.jobs.cz/?location=R200000&",
+		"host": "csob.jobs.cz",
+		"widgetId": "2f78cc04-33e9-4d59-b896-e44e30f47a29",
+		"apiKey": "4216d6b961c813e0822348c0d2ec2d90aa368bbdfba02aff6386da1eb62c6474",
+		"filters": []
+	},
+	"Sporitelna": {
+		"type": "graphql",
+		"url": "https://csas.jobs.cz/?location=R200000",
+		"host": "csas.jobs.cz",
+		"widgetId": "0d1aa35e-694c-47f8-822a-faebd6774624",
+		"apiKey": "29d6cf5d9315c9d98bbc00190af96f407173ca1b60f0142393bb85880c492cd1",
+		"filters": []
+	},
+	"trinitybank": {
+		"type": "graphql",
+		"url": "https://trinitybank.jobs.cz/?location=R200000",
+		"host": "trinitybank.jobs.cz",
+		"widgetId": "7b8d9a31-2e84-4514-8d57-0f89b3596f8f",
+		"apiKey": "ef10a269963bc164e5fdfdfdc781d4688dd0279101ac038992f3c39eda5f9488",
+		"filters": [{"type": "location", "values": ["R200000"]}]
+	},
+	"moneta": {
+		"type": "graphql",
+		"url": "https://moneta.jobs.cz/?location=R200000",
+		"host": "moneta.jobs.cz",
+		"widgetId": "4ba69b7f-8228-485e-b241-cdbcf6969ce3",
+		"apiKey": "c3ce1e24200923c75c165a85ef52a3890e91c1d995944eb8c83788178ddeb149",
+		"filters": []
+	},
+	"rafiaisen": {
+		"type": "graphql",
+		"url": "https://rb.jobs.cz/",
+		"host": "rb.jobs.cz",
+		"widgetId": "9d6b168a-40a0-4687-a138-82f36a5762e3",
+		"apiKey": "beb0e1930977b8b10f9bcafc2b13d3b8d75e21d65eb0d972d8fefb9d13501795",
+		"filters": []
+	},
+	"eyjobs": {
+		"type": "graphql",
+		"url": "https://ey.jobs.cz",
+		"host": "ey.jobs.cz",
+		"widgetId": "80055673-d06a-41f2-9356-98a56200be34",
+		"apiKey": "c435f8c70dbb970a547affd9ab94b5a693433ab7b13aed727269bd8530d74156",
+		"filters": []
+	},
+	"aricoma": {
+		"type": "graphql",
+		"url": "https://aricoma.jobs.cz/?f_location=R200000",
+		"host": "aricoma.jobs.cz",
+		"widgetId": "27f5fafe-27b5-4224-bf3b-0767d9020a41",
+		"apiKey": "91c666d402dd20f665bf5ba13badfdc971ea5bf903188e49622d644f1daa4f1f",
+		"filters": [{"type": "location", "values": ["R200000"]}]
+	},
+	"airbank": {
+		"type": "html",
+		"url": "https://kariera.airbank.cz/prehled-pozic?&city%5B%5D=3030",
+        "cssClass": "search-result-card"
+	},
+	"jobscz": {
+		"type": "html",
+		"url":"https://www.jobs.cz/prace/praha/?q%5B%5D=analytik%20analyst%20business%20datový%20specialista%20IT&locality%5Bradius%5D=20",
+		"cssClass":"link-primary.SearchResultCard__titleLink"
+	},
+	"startupjobs": {
+		"type": "rest",
+		"url": "https://core.startupjobs.cz/api/search/offers?locationPreference%5B%5D=remote",
+		"host": "www.startupjobs.cz"
+	}
+}
