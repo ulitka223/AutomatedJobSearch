@@ -1,10 +1,11 @@
+require('dotenv').config()
 const axios = require('axios');
 const cheerio = require('cheerio');
 const fs = require('fs');
 const cron = require('node-cron');
 
-const TELEGRAM_TOKEN = '';
-const CHAT_ID = '';
+const TELEGRAM_TOKEN = process.env.TELEGRAM_TOKEN.trim();
+const CHAT_ID = process.env.CHAT_ID.trim();
 const STATE_FILE = './seen_jobs.json';
 const SITES_FILE = './sites.json';
 const API_URL = "https://api.capybara.lmc.cz/api/graphql/widget";
